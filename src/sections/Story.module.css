@@ -1,0 +1,127 @@
+.section {
+  padding: 8rem 5vw;
+  background: #0f0b10;
+  position: relative;
+  overflow: hidden;
+  scroll-margin-top: 72px;
+}
+
+/* Indian-inspired decorative border strip at top of section */
+.section::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 8px,
+    rgba(212,168,67,.15) 8px,
+    rgba(212,168,67,.15) 9px
+  );
+}
+
+/* Animated radial gradient background (breathe) */
+.section::before {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(ellipse 80% 70% at 50% 50%, rgba(192,57,43,.09) 0%, transparent 70%);
+  animation: breathe 8s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1);    opacity: .7; }
+  50%       { transform: scale(1.18); opacity: 1;  }
+}
+
+.inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.label { margin-bottom: 1.2rem; }
+.labelText {
+  font-size: .62rem;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  color: #d4a843;
+}
+
+.textBlock {}
+
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 400;
+  line-height: 1.25;
+  color: rgba(245,240,232,.92);
+  margin-bottom: 1.8rem;
+  text-shadow: 0 2px 40px rgba(212,168,67,.08);
+}
+.heading em {
+  font-style: italic;
+  background: linear-gradient(135deg, #d4a843, #f0c765);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2.2rem;
+}
+.divider span {
+  flex: 1;
+  max-width: 80px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212,168,67,.4), transparent);
+}
+/* Slow rotation on the divider SVG ornament */
+.divider svg {
+  animation: spinSlow 12s linear infinite;
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.textBlock p {
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.9;
+  color: rgba(245,240,232,.6);
+  margin-bottom: 1.2rem;
+}
+.textBlock p strong {
+  color: rgba(245,240,232,.85);
+  font-weight: 500;
+}
+
+/* Subtle gold left-border accent on the first paragraph only */
+.textBlock p:first-child {
+  border-left: 2px solid rgba(212,168,67,.1);
+  padding-left: 1.2rem;
+}
+
+/* ─── Tablet (768px) ─────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .section  { padding: 5rem 6vw; }
+  .heading  { font-size: 1.8rem; }
+}
+
+/* ─── Phone (480px) ──────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .section       { padding: 4rem 1.4rem; }
+  .heading       { font-size: 1.55rem; }
+  .textBlock p   { font-size: .92rem; }
+  .inner         { max-width: 100%; }
+}

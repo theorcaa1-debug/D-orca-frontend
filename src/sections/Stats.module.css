@@ -1,0 +1,29 @@
+.strip {
+  padding: 3.5rem 5vw;
+  background: linear-gradient(90deg, rgba(13,148,136,.12) 0%, rgba(201,168,76,.08) 100%);
+  border-top: 1px solid rgba(255,255,255,.05);
+  border-bottom: 1px solid rgba(255,255,255,.05);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+  gap: 2rem;
+  text-align: center;
+}
+.num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #c9a84c, #e8c96b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+.label {
+  font-size: .75rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #8a8a8a;
+  margin-top: .5rem;
+}

@@ -1,0 +1,65 @@
+.footer {
+  background: #0f0b10;
+  border-top: 1px solid rgba(255,255,255,.05);
+  padding: 3.5rem 5vw 2rem;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .9rem;
+  margin-bottom: 2.5rem;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #d4a843, #f0c765);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tagline {
+  font-size: .7rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,.25);
+}
+
+.socials {
+  display: flex;
+  gap: .9rem;
+  margin-top: .4rem;
+}
+.socials a {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(245,240,232,.35);
+  text-decoration: none;
+  font-size: .7rem;
+  font-weight: 500;
+  transition: border-color .25s, color .25s;
+}
+.socials a:hover { border-color: #d4a843; color: #f0c765; }
+
+.bottom {
+  text-align: center;
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(255,255,255,.04);
+  font-size: .72rem;
+  color: rgba(255,255,255,.15);
+}
+
+/* ─── Phone (480px) ──────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .footer  { padding: 2.5rem 1.4rem 1.5rem; }
+  .logo    { font-size: 1.5rem; }
+  .tagline { font-size: .6rem; }
+}
